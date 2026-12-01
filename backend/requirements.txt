@@ -1,0 +1,26 @@
+# Web 框架
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+
+# ORM 与数据库（SQLAlchemy 2.x）
+sqlalchemy==2.0.36
+pymysql==1.1.1
+cryptography==44.0.0
+
+# 配置管理
+pydantic==2.10.4
+pydantic-settings==2.7.0
+python-dotenv==1.0.1
+
+# JWT 与密码哈希
+python-jose[cryptography]==3.3.0
+passlib[bcrypt]==1.7.4
+bcrypt==4.0.1
+
+# 数据校验辅助
+email-validator==2.2.0
+python-multipart==0.0.20
+
+# 测试
+pytest==8.3.4
+httpx==0.28.1
